@@ -1,3 +1,4 @@
+
 # MLTantra AI — Agentic ML Studio
 Powered by NeuratantraAI | Python starter project
 
@@ -79,3 +80,7 @@ The stages use one Python coordinator rather than 23 independent autonomous LLM 
 
 ## 9. Tests
 From the project folder, run the interpreter's `-m pytest -q` command. All demo data is synthetic. Real data may contain leakage, duplicate entities, imbalanced classes, irregular timelines or sensitive information. Exclude inappropriate features, verify split suitability and never rely on the scores alone. Random splits are for independent rows only. For time-dependent or grouped supervised records, use a different validation implementation before training. No universal minimum quality threshold or automatic production approval is implemented. Do not use this starter to make high-stakes individual decisions.
+
+# MLTantra-AI
+AI-powered machine learning platform for automated data analysis, model training and predictions.
+
